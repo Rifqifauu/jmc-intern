@@ -1,0 +1,24 @@
+{
+  "projects": [
+    {
+      "name": "Aplikasi E-Commerce Fashion Lokal",
+      "description": "Platform belanja online yang dikembangkan khusus untuk brand fashion lokal Indonesia. Aplikasi ini menyediakan fitur katalog produk dengan foto berkualitas tinggi, keranjang belanja yang mudah digunakan, serta integrasi dengan berbagai metode pembayaran digital seperti kartu kredit, transfer bank, dan e-wallet populer.",
+      "image": "https://cdn.dribbble.com/userupload/15847505/file/original-69fe9103427ca01824bdec8dd8e07af3.png"
+    },
+    {
+      "name": "Sistem Manajemen Rumah Sakit (SIMRS)",
+      "description": "Aplikasi terintegrasi untuk membantu rumah sakit dalam mengelola data pasien, rekam medis elektronik, serta penjadwalan dokter. Sistem ini memungkinkan tenaga medis mengakses data pasien secara cepat dan aman, mengurangi risiko kesalahan pencatatan manual.",
+      "image": "https://graffersid.com/wp-content/uploads/2023/08/GraffersID-Case-Study-Hospital-Management-System.webp"
+    },
+    {
+      "name": "Platform Kursus Online Interaktif",
+      "description": "Sebuah platform e-learning modern yang menyediakan berbagai kursus online dengan video pembelajaran, kuis interaktif, serta sistem sertifikasi digital. Platform ini mendukung integrasi dengan sistem pembayaran untuk monetisasi konten, serta fitur komunitas agar pengguna dapat berdiskusi dengan pengajar maupun sesama peserta kursus.",
+      "image": "https://mir-s3-cdn-cf.behance.net/project_modules/1400/f2accd171594531.66c7f8eee53d8.png"
+    },
+    {
+      "name": "Aplikasi Manajemen Gudang (WMS)",
+      "description": "Warehouse Management System yang dikembangkan untuk mengoptimalkan proses keluar masuk barang di gudang. Aplikasi ini dilengkapi dengan fitur pelacakan barang berbasis barcode/QR code, pencatatan inventori secara otomatis, hingga laporan stok yang diperbarui secara real-time.",
+      "image": "https://www.geckoboard.com/uploads/Inventory-dashboard-example.png"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+[
+  {
+    "title": "Web Development",
+    "desc": "Kami membuat website profesional, responsif, dan SEO-friendly untuk kebutuhan bisnis Anda.",
+    "image": "/images/web.jpg",
+    "features": ["Desain Responsif", "SEO Friendly", "CMS Custom", "Maintenance"],
+    "link": "#"
+  },
+  {
+    "title": "Mobile Apps",
+    "desc": "Kami mengembangkan aplikasi mobile untuk Android & iOS yang cepat, aman, dan mudah digunakan.",
+    "image": "/images/mobile.jpg",
+    "features": ["Android & iOS", "UI/UX Modern", "Integrasi API", "Skalabilitas Tinggi"],
+    "link": "#"
+  },
+  {
+    "title": "IT Consultant",
+    "desc": "Membantu bisnis Anda menemukan solusi teknologi terbaik sesuai kebutuhan perusahaan.",
+    "image": "/images/consultant.jpg",
+    "features": ["Analisis Kebutuhan", "Strategi Digital", "Efisiensi Sistem", "Skalabilitas"],
+    "link": "#"
+  }
+]
